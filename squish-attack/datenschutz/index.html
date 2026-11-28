@@ -34,12 +34,12 @@
   <main id="inhalt" class="wrap page">
     <p class="crumb"><a href="../../">Spoo Studio</a> · Squish Attack · Datenschutz</p>
     <h1>Datenschutz für Squish Attack</h1>
-    <p class="sub">Stand: 16. November 2026. Diese Erklärung beschreibt den aktuellen technischen Stand der iPhone-App Squish Attack. Sie ist kein Rechtsrat. Offene Hinweise sind gekennzeichnet.</p>
+    <p class="sub">Stand: 28. November 2026. Diese Erklärung beschreibt den aktuellen technischen Stand der iPhone-App und der Web-Version von Squish Attack. Sie ist kein Rechtsrat. Offene Hinweise sind gekennzeichnet.</p>
 
     <article class="article">
       <div class="note">
         <strong>Kurz gesagt</strong>
-        Du spielst ohne Konto, ohne Namen und ohne E-Mail. Wir speichern eine zufällige Geräte-Kennung und deinen Spielstand. In der iPhone-App gibt es Werbung von Google AdMob, vorher fragen wir um Erlaubnis. Optional kannst du einmalig Werbefrei über den App Store kaufen. Es gibt kein Game Center und keine Anmeldung mit Apple oder Google.
+        Du spielst ohne Konto, ohne Namen und ohne E-Mail. Wir speichern eine zufällige Geräte-Kennung und optional deinen Spielstand in der Cloud. In der iPhone-App gibt es Zwischenwerbung von Google AdMob: in den Leveln 1–5 keine, danach jedes 3. gelöste Level, im Endlos-Modus alle 15 Minuten. Die Einwilligung (UMP) kommt beim Start, Apples Tracking-Frage erst nach dem ersten gewonnenen Level. Es gibt keine Werbung für Hilfsmittel, keine In-App-Käufe in Version 1.0, kein Game Center und keine Anmeldung mit Apple oder Google. Die Web-Version hat keine AdMob-Werbung.
       </div>
 
       <h2>1. Verantwortlicher</h2>
@@ -51,16 +51,16 @@
 
       <h2>2. Welche Daten wir verarbeiten</h2>
       <h3>Anonyme Spieler-Kennung</h3>
-      <p>Beim ersten Start erzeugt dein Gerät eine zufällige Kennung. Sie bleibt auf deinem Gerät, vor allem im iOS-Schlüsselbund, mit dem lokalen Speicher als Reserve. Unser Server speichert nur einen daraus berechneten, nicht umkehrbaren Wert (SHA-256). Daraus lässt sich nicht ablesen, wer du bist. Wir erheben keinen Namen, keine E-Mail und keine Apple-ID.</p>
+      <p>Beim ersten Start erzeugt dein Gerät eine zufällige Kennung. In der iPhone-App bleibt sie vor allem im iOS-Schlüsselbund, mit dem lokalen Speicher als Reserve. In der Web-Version liegt sie nur im lokalen Speicher des Browsers. Unser Server speichert nur einen daraus berechneten, nicht umkehrbaren Wert (SHA-256). Daraus lässt sich nicht ablesen, wer du bist. Wir erheben keinen Namen, keine E-Mail und keine Apple-ID.</p>
 
       <h3>Spielstand und Fortschritt</h3>
-      <p>Damit dein Stand gesichert und auf demselben Gerät wiederhergestellt werden kann, speichern wir:</p>
+      <p>Damit dein Stand gesichert und auf demselben Gerät wiederhergestellt werden kann, speichern wir optional in der Cloud:</p>
       <ul>
         <li>freigespielte Level, Sterne und die beste Zugzahl</li>
         <li>den Endlos-Spielstand</li>
-        <li>den Werkzeug-Vorrat für das Endlos-Spiel (Rakete und Zauberstab)</li>
+        <li>den Werkzeug-Vorrat im Abenteuer (Rakete und +3 Züge, höchstens eines je Sorte)</li>
       </ul>
-      <p>Im Abenteuer werden Hilfen (Rakete, +3 Züge) einzeln eingesetzt, jeweils nach einem kurzen Clip, außer mit Werbefrei; sie sammeln sich nicht an. Im gespeicherten Stand können trotzdem Vorratsfelder mitübertragen werden, weil das das aktuelle Speicherformat so vorsieht.</p>
+      <p>Hilfen kommen nach festgelegten Abenteuer-Leveln in den Vorrat, nicht durch das Ansehen von Werbung. Sie stapeln sich nicht. Eine Login-Serie (Tage und Titel) wird nur auf dem Gerät im lokalen Speicher gehalten, nicht in die Cloud geschrieben. Bekommst du dabei eine Hilfe, landet sie im normalen Vorrat und kann mit dem Spielstand gesichert werden.</p>
 
       <h3>Lokales Werkzeug-Protokoll (Testfunktion)</h3>
       <p>In den Einstellungen gibt es eine Werkzeug-Statistik. Sie merkt sich auf deinem Gerät, wann und wo du Hilfsmittel benutzt hast. Du kannst sie selbst exportieren oder löschen. Sie wird nicht automatisch an uns gesendet.</p>
@@ -94,10 +94,10 @@
 
       <h2>5. Empfänger und Dienstleister</h2>
       <ul>
-        <li><strong>Supabase</strong> (Supabase Inc.) für Datenbank und Server-Funktion. Das Projekt liegt laut unserer technischen Dokumentation in der Region eu-central-1 (Frankfurt am Main, EU).</li>
-        <li><strong>Google AdMob</strong> (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) für Werbung in der App. Google kann dabei Geräte-Kennungen (zum Beispiel die Werbe-ID, nur mit deiner Erlaubnis), die IP-Adresse, einen ungefähren Standort und Interaktionen mit Werbung verarbeiten, auch in den USA (EU-US Data Privacy Framework). Mehr dazu: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
-        <li><strong>Apple</strong> für den App Store und den einmaligen Werbefrei-Kauf über StoreKit sowie für den iOS-Schlüsselbund. Die Zahlung läuft über Apple; wir erhalten keine Kartendaten. Es gelten die Bedingungen von Apple.</li>
-        <li><strong>GitHub Pages</strong> (GitHub Inc.) für diese Website (spoostudio.de). Beim Aufruf verarbeitet GitHub deine IP-Adresse in Server-Protokollen.</li>
+        <li><strong>Supabase</strong> (Supabase Inc.) als Auftragsverarbeiter für Datenbank und Server-Funktion (Cloud-Spielstand und Duell). Das Projekt liegt in der Region eu-central-1 (Frankfurt am Main, EU).</li>
+        <li><strong>Google AdMob</strong> (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) als Auftragsverarbeiter für Werbung in der iPhone-App. Google kann dabei Geräte-Kennungen (zum Beispiel die Werbe-ID, nur mit deiner Erlaubnis), die IP-Adresse, einen ungefähren Standort und Interaktionen mit Werbung verarbeiten, auch in den USA (EU-US Data Privacy Framework). Mehr dazu: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
+        <li><strong>Apple</strong> für die Bereitstellung über den App Store und für den iOS-Schlüsselbund. In Version 1.0 gibt es keine In-App-Käufe. Es gelten die Bedingungen von Apple.</li>
+        <li><strong>GitHub Pages</strong> (GitHub Inc.) für diese Website (spoostudio.de) und für die Web-Version des Spiels. Beim Aufruf verarbeitet GitHub deine IP-Adresse in Server-Protokollen.</li>
       </ul>
       <div class="todo">
         <strong>Noch zu bestätigen</strong>
@@ -106,11 +106,13 @@
       <p>Es gibt kein Game Center. Eine Anmeldung mit Apple oder Google ist derzeit nicht eingebaut.</p>
 
       <h2>6. Werbung und Einwilligung (nur iPhone-App)</h2>
-      <p>Beim ersten Start fragen wir dich zuerst mit dem Einwilligungsdialog von Google (UMP), ob personalisierte Werbung erlaubt ist. Danach erscheint Apples Frage, ob Apps dich über Apps hinweg verfolgen dürfen (ATT). Lehnst du ab, gibt es keine Werbe-ID (IDFA); Werbung kann trotzdem erscheinen, dann ohne Personalisierung über die Werbe-ID.</p>
+      <p>Nur die iPhone-App zeigt Werbung, und zwar Zwischenwerbung von Google AdMob. In den Abenteuer-Leveln 1–5 erscheint keine Zwischenwerbung, danach nach jedem 3. gelösten Level, im Endlos-Modus etwa alle 15 Minuten. Es gibt keine Belohnungsclips und keine Werbung, um Hilfsmittel zu bekommen.</p>
+      <p>Beim Start erscheint zuerst der Einwilligungsdialog von Google (User Messaging Platform, UMP), soweit Google ihn für deine Region verlangt (insbesondere in der EU, dem EWR und dem Vereinigten Königreich). Apples Frage, ob Apps dich über Apps hinweg verfolgen dürfen (ATT), kommt erst nach dem ersten gewonnenen Level, und nur wenn die UMP-Einwilligung abgeschlossen ist. Lehnst du ATT ab, gibt es keine Werbe-ID (IDFA); Zwischenwerbung kann trotzdem erscheinen, dann ohne Personalisierung über diese Kennung.</p>
       <p>Du kannst das später ändern: in den iOS-Einstellungen unter Datenschutz → Tracking und, wenn Google das verlangt, in den Spieleinstellungen über „Werbe-Einwilligung ändern“.</p>
+      <p>Zur Transparenz für Werbenetzwerke liegt unter <a href="https://spoostudio.de/app-ads.txt">spoostudio.de/app-ads.txt</a> eine <code>app-ads.txt</code>-Datei.</p>
 
-      <h2>7. Werbefrei-Kauf (nur iPhone-App)</h2>
-      <p>In der App kannst du einmalig Werbefrei kaufen. Das Produkt heißt <code>squish.adfree</code>, kostet 4,99&nbsp;€ und ist ein Nicht-Verbrauch-Artikel über Apples StoreKit. Der Kauf entfernt die Werbung vor Hilfsmitteln, die Zwischenwerbung alle zehn Level und die Werbung im Endlos-Modus (alle fünfzehn Minuten). Die Stern-Regeln sind mit und ohne Kauf gleich. Den Kauf kannst du in den Einstellungen über „Käufe wiederherstellen“ auf einem Gerät mit derselben Apple-ID zurückholen.</p>
+      <h2>7. Keine In-App-Käufe (Version 1.0)</h2>
+      <p>In Version 1.0 gibt es keine Käufe in der App, auch kein Werbefrei-Angebot. Die Web-Version hat ebenfalls keine Käufe.</p>
 
       <h2>8. Diese Website</h2>
       <p>spoostudio.de wird über GitHub Pages bereitgestellt. Wir setzen auf diesen Seiten keine eigenen Cookies und keine Analyse-Werkzeuge. Beim Aufruf verarbeitet der Hoster deine IP-Adresse in Protokollen. Schriftarten liegen auf diesem Server, nicht bei Google Fonts.</p>
@@ -126,7 +128,7 @@
       <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren.</p>
 
       <h2>11. Änderungen</h2>
-      <p>Wir passen diese Erklärung an, wenn sich das Spiel ändert. Stand: 16. November 2026.</p>
+      <p>Wir passen diese Erklärung an, wenn sich das Spiel ändert. Stand: 28. November 2026.</p>
     </article>
   </main>
 
